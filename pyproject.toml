@@ -44,7 +44,7 @@ dependencies = [
     "pyrofork>=2.3.45",
     "pykeyboard",
     "ffmpeg-python",
-    "ntgcalls==2.0.6",
+    "ntgcalls==2.1.0",
     "py-tgcalls==2.2.8",
     "motor>=3.4.0",
     "psutil",
